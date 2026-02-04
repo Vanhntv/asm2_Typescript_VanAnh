@@ -1,0 +1,19 @@
+{
+  "movies": [
+    {
+      "title": "Đỏ mưa",
+      "poster": "https://image.vovworld.vn/w500/Uploaded/vovworld/vjryqdxwp/2022_12_30/310327885_10161128813104162_8145383137703848317_n_FZBY.jpg",
+      "duration": 122,
+      "category": "Hành động  ",
+      "id": 1
+    },
+    {
+      "title": "ok",
+      "poster": "https://image.vovworld.vn/w500/Uploaded/vovworld/vjryqdxwp/2022_12_30/310327885_10161128813104162_8145383137703848317_n_FZBY.jpg",
+      "duration": 999,
+      "category": "ok",
+      "id": 2
+    }
+  ],
+  "users": []
+}
